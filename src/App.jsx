@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import bgimage from './assets/Media/bgimage.jpg'
+import bgimage from './assets/Media/bgImage.jpg'
 import './App.css';
 import Button from 'react-bootstrap/Button';
 
